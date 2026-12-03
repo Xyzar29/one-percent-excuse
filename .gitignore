@@ -1,0 +1,12 @@
+# Kit download and local build/grading artifacts — never part of the entry.
+u-pad1221-the-one-percent-excuse-81abf91a-kit/
+kit.tar.gz
+out/
+bundle.tar.gz
+bundle.log
+check.log
+submit.log
+status.log
+entry-receipt.txt
+prompt.txt
+muse-usage.jsonl
